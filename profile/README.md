@@ -13,7 +13,7 @@ Acreditamos que a tecnologia é a chave para transformar o setor de mobilidade. 
 
 ## 💻 Nossa Visão de Tecnologia
 
-Nossos repositórios refletem o motor tecnológico que impulsiona o Grupo Mol. Desenvolvemos ecossistemas internos focados em:
+Nossos repositórios refletem o motor tecnológico. Desenvolvemos ecossistemas internos focados em:
 
 * ⚙️ **Eficiência Operacional:** Sistemas desenvolvidos sob medida para garantir processos mais ágeis no chão de loja e nas rotinas administrativas.
 * 🔄 **Integração em Tempo Real:** Soluções que conectam diferentes filiais e unificam dados de ponta a ponta.
@@ -32,5 +32,5 @@ Embora estejamos sempre explorando novas soluções, nossa base tecnológica se 
 
 <div align="center">
   <p><i>"Movidos pela paixão e acelerados pela inovação."</i></p>
-  <p><b>Grupo Mol © <?php echo date('Y'); ?> 2024</b></p>
+  <p><b>Grupo Mol © <?php echo date('Y'); ?> 2026</b></p>
 </div>
